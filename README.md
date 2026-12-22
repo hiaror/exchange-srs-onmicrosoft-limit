@@ -190,3 +190,7 @@ After the two Salesforce settings were turned off, forwards of that mail kept th
 ## Disclaimer
 
 Provided as-is for reference and learning purposes. Test the approach in a non-production environment before applying it to one that matters. Microsoft 365 and Salesforce behaviour can change, so confirm the current guidance in the vendor documentation.
+
+## Blog Post
+
+A full write-up of how I found the cause, the Salesforce settings behind it, and how I checked the result is at [AroraMSP: Forwarded email failing with 550 5.7.236, and why it counted against our onmicrosoft.com limit](https://aroramsp.com/blog/exchange-srs-onmicrosoft-limit/).
